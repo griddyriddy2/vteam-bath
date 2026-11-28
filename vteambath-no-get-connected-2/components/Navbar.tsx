@@ -11,6 +11,7 @@ const pages = [
   { label: "Home", href: "/" },
   { label: "About Us", href: "/about" },
   { label: "Our Projects", href: "/projects" },
+  { label: "Opportunities", href: "/opportunities" },
   { label: "Apply for Project Leader", href: "/project-leader" },
   { label: "Contact", href: "/contact" },
 ];

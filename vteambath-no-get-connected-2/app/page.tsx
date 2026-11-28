@@ -283,6 +283,10 @@ export default function Home() {
 
             </p>
 
+            <Link href="/opportunities" className="mt-5 inline-flex items-center gap-2 font-bold text-[#A83D3D] hover:underline">
+              Explore opportunities and events <ArrowRight size={16} />
+            </Link>
+
           </div>
 
 

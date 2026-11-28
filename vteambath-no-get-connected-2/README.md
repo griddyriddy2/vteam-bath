@@ -33,3 +33,9 @@ Open http://localhost:3000. Keep your previous site as a backup.
 - Minimal Instagram and WhatsApp icons are included inline.
 - On project cards, collaboration labels only appear for V Code (confirmed) and V Aware (previous campaign); descriptions of other opportunities remain visible without a misleading collaboration heading.
 - Explore Opportunities under Register Volunteering Interest links to the official SU volunteer browsing directory.
+
+## Maintaining opportunities and events
+
+Edit `lib/events.ts` to update `/opportunities`. Give each record a stable ID and title. Include a description or card destination only when verified. Omit unknown details.
+
+For a confirmed date, use `start` in YYYY-MM-DD format. Supply an inclusive `end` for a confirmed multi-day event. The page groups entries on each request using the calendar date in Bath. An event is ongoing on its start and end dates and moves into history the following day. For undated entries use `status: "ongoing"` or `status: "past"`. The team confirmed Santa Dash as past without supplying a date or destination.
